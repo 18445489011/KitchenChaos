@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b05e7a2076f20b44b97bd9eee65b57e9, type: 3}
+  m_Name: CuttingRecipeList
+  m_EditorClassIdentifier: Assembly-CSharp::CuttingRecipeListSO
+  list:
+  - input: {fileID: 11400000, guid: adb99f4ea21d1b74a8b2d17695e796e9, type: 2}
+    output: {fileID: 11400000, guid: 858638fabf9a37b4baefe75ff6730792, type: 2}
+    cuttingCountMax: 5
+  - input: {fileID: 11400000, guid: 3e0a64c6b010d06499d4c0bf073880ed, type: 2}
+    output: {fileID: 11400000, guid: 1119160f06525a44c8491503d851b945, type: 2}
+    cuttingCountMax: 4
+  - input: {fileID: 11400000, guid: 2ed2b04d326103e4682abfdfa4d4b2f7, type: 2}
+    output: {fileID: 11400000, guid: f50946a1ed626ad48a3129dd1ccfa3e5, type: 2}
+    cuttingCountMax: 3

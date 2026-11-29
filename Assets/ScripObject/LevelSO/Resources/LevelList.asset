@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86b035a387733a64e9fcdd32f7b8e031, type: 3}
+  m_Name: LevelList
+  m_EditorClassIdentifier: 
+  levels:
+  - {fileID: 11400000, guid: f53775b613bb68d4db48c70be902ebec, type: 2}
+  - {fileID: 11400000, guid: ed9b193952a75744986ce254510ea671, type: 2}
+  - {fileID: 11400000, guid: 9770add8d8e6e2d44a51680f77f5ef68, type: 2}

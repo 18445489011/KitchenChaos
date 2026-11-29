@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebae5f1a2e10b2247a9e1fbb179c1512, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: 
+  levelName: "\u7B2C1\u5173 \u65B0\u624B\u5C0F\u53A8"
+  description: "\u53EA\u51FA\u7B80\u5355\u9910\uFF1A\u5C0F\u4EFD\u6C49\u5821\u5305\u548C\u5C0F\u4EFD\u829D\u58EB\u6C49\u5821\u5305"
+  timeLimit: 90
+  orderMaxCount: 5
+  orderRate: 2.5
+  targetMoney: 60
+  availableRecipes:
+  - {fileID: 11400000, guid: ffbd470340e9e5e42b44ce3e7b28d1e9, type: 2}
+  - {fileID: 11400000, guid: 334b47bafa3c13840bb2ba1f73f427c2, type: 2}

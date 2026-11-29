@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1d066d34c222a647a2c079a11ecf0f5, type: 3}
+  m_Name: _RecipeListSO
+  m_EditorClassIdentifier: 
+  recipeSOList:
+  - {fileID: 11400000, guid: bb44a6ba8217d9748965fd045afa6dcc, type: 2}
+  - {fileID: 11400000, guid: ffbd470340e9e5e42b44ce3e7b28d1e9, type: 2}
+  - {fileID: 11400000, guid: 334b47bafa3c13840bb2ba1f73f427c2, type: 2}
+  - {fileID: 11400000, guid: a9d900495c5a3fb45bf64dd6bf98e1b1, type: 2}
+  - {fileID: 11400000, guid: 5e6672f69a35393489d04f3436456919, type: 2}
+  - {fileID: 11400000, guid: 6e559449fa4831d4a89d23802ebbf677, type: 2}
